@@ -1,0 +1,105 @@
+{
+  "project_name": "PPDB 2026/2027 Sekolah Al Azhar Insan Cendekia Jatibening Bekasi",
+  "theme": "Light",
+  "archetype": "Archetype 1 (Organic & Earthy) blended with Archetype 4 (Clean Authority)",
+  "vibe": "Modern Islamic premium, Clean, Elegant, Family-friendly, Academically Strong",
+  "colors": {
+    "primary": "#059669",
+    "primary_hover": "#047857",
+    "secondary": "#1E3A8A",
+    "secondary_hover": "#1E40AF",
+    "accent": "#D4AF37",
+    "accent_hover": "#B8982D",
+    "background_main": "#FDFBF7",
+    "background_secondary": "#F0FDF4",
+    "background_card": "#FFFFFF",
+    "text_main": "#0F172A",
+    "text_muted": "#475569",
+    "border": "#E2E8F0"
+  },
+  "typography": {
+    "heading_font": "Outfit",
+    "body_font": "Plus Jakarta Sans",
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-secondary leading-tight",
+      "h2": "text-3xl sm:text-4xl font-bold tracking-tight text-secondary leading-tight",
+      "h3": "text-xl sm:text-2xl font-semibold text-secondary",
+      "body": "text-base text-text_muted leading-relaxed",
+      "label": "text-sm font-semibold tracking-wider text-primary uppercase"
+    }
+  },
+  "layout_and_spacing": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "section_padding": "py-20 lg:py-32",
+    "card_radius": "rounded-3xl",
+    "button_radius": "rounded-full",
+    "shadow_soft": "shadow-xl shadow-emerald-900/5",
+    "shadow_hover": "shadow-2xl shadow-emerald-900/10"
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-white hover:bg-primary_hover rounded-full px-8 py-4 transition-all duration-300 font-semibold shadow-lg shadow-emerald-600/20 data-[testid=btn-primary]",
+      "secondary": "bg-secondary text-white hover:bg-secondary_hover rounded-full px-8 py-4 transition-all duration-300 font-semibold shadow-lg shadow-blue-900/20 data-[testid=btn-secondary]",
+      "accent": "bg-accent text-white hover:bg-accent_hover rounded-full px-8 py-4 transition-all duration-300 font-semibold shadow-lg shadow-amber-600/20 data-[testid=btn-accent]",
+      "outline": "border-2 border-primary text-primary hover:bg-primary/5 rounded-full px-8 py-4 transition-all duration-300 font-semibold data-[testid=btn-outline]"
+    },
+    "cards": {
+      "base": "bg-white rounded-3xl p-8 shadow-xl shadow-slate-200/50 border border-slate-100 hover:-translate-y-1 transition-transform duration-300 relative overflow-hidden"
+    },
+    "inputs": {
+      "base": "w-full rounded-xl border-slate-200 bg-white px-4 py-3 text-text_main focus:ring-2 focus:ring-primary focus:border-transparent transition-all shadow-sm"
+    },
+    "badges": {
+      "base": "inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800"
+    }
+  },
+  "media": {
+    "hero_image": "https://images.unsplash.com/photo-1603958956194-cf9718dba4b1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzZ8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBzY2hvb2wlMjBidWlsZGluZ3xlbnwwfHx8fDE3Nzg1OTY2NzN8MA&ixlib=rb-4.1.0&q=85",
+    "student_image_1": "https://images.unsplash.com/photo-1638040895680-59de2786b189?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODd8MHwxfHNlYXJjaHwyfHxtdXNsaW0lMjBzdHVkZW50c3xlbnwwfHx8fDE3Nzg1OTY2NzN8MA&ixlib=rb-4.1.0&q=85",
+    "student_image_2": "https://images.unsplash.com/photo-1608453162650-cba45689c284?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODd8MHwxfHNlYXJjaHwxfHxtdXNsaW0lMjBzdHVkZW50c3xlbnwwfHx8fDE3Nzg1OTY2NzN8MA&ixlib=rb-4.1.0&q=85",
+    "family_image": "https://images.unsplash.com/photo-1577897113292-3b95936e5206?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNzl8MHwxfHNlYXJjaHwxfHxoYXBweSUyMGFzaWFuJTIwZmFtaWx5fGVufDB8fHx8MTc3ODU5NjY3M3ww&ixlib=rb-4.1.0&q=85",
+    "ai_abstract_bg": "https://images.unsplash.com/photo-1770198451881-fe5a4ed592a8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzZ8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBzY2hvb2wlMjBidWlsZGluZ3xlbnwwfHx8fDE3Nzg1OTY2NzN8MA&ixlib=rb-4.1.0&q=85"
+  },
+  "pages_and_sections": [
+    {
+      "name": "Landing Page",
+      "sections": [
+        "Hero with dual CTA (WhatsApp + Form)",
+        "Problem/Value Prop (Highlighting YDMS AIMRL Model)",
+        "Jenjang Cards (TK/SD/SMP/SMA) with per-level WhatsApp prefilled message",
+        "Keunggulan 6-grid section",
+        "AI WhatsApp Assistant flow explainer (How AI helps learning)",
+        "Alur PPDB Timeline 6 steps",
+        "Lead Pre-Registration Form with validation",
+        "School Visit Booking Modal",
+        "Konten Personalisasi (4 card)",
+        "Testimoni carousel",
+        "FAQ Accordion",
+        "Final CTA",
+        "Footer"
+      ]
+    },
+    {
+      "name": "Admin Dashboard",
+      "sections": [
+        "Login",
+        "Lead Table (with filtering)",
+        "CSV Export Functionality"
+      ]
+    }
+  ],
+  "global_elements": [
+    "Sticky Navbar with smooth scroll",
+    "Floating WhatsApp Button",
+    "Floating AI Chatbot widget (real Claude integration simulation for UI)"
+  ],
+  "technical_instructions": {
+    "frameworks": "React, Tailwind CSS, Shadcn UI",
+    "icons": "lucide-react",
+    "animations": "framer-motion for smooth entrance and scroll-triggered animations. Stagger lists.",
+    "accessibility": "Ensure high contrast, use ARIA labels for buttons and modals. Use focus states clearly.",
+    "testing": "All interactive and key informational elements MUST include a data-testid attribute.",
+    "data_fetching": "Implement proper loading states for form submission and WhatsApp redirects.",
+    "copywriting": "Formal Indonesian, warm, persuasive, and professional. Ensure high emotional connection with parents."
+  }
+}
